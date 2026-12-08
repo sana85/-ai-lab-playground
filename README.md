@@ -89,4 +89,5 @@ Les mêmes noms fonctionnent comme **variables d'environnement**. Un étudiant p
 - *Erreur 404 ou « model not found »* : le modèle a été retiré. Choisissez-en un autre dans *Modèles utilisés*.
 - *Erreur 429* : limite de débit de l'offre gratuite. Patientez, réduisez le nombre de seeds, ou utilisez une clé personnelle.
 - *Installation trop lourde sur Streamlit Cloud* : `torch` est installé par `sentence-transformers`. Pour une version CPU plus légère, on peut ajouter `--extra-index-url https://download.pytorch.org/whl/cpu` en tête de `requirements.txt`. Testez-le d'abord : un index supplémentaire peut modifier la résolution d'autres paquets.
+- *« No module named 'torchvision' »* : vérifiez que `torchvision` figure dans `requirements.txt`, puis réinstallez (`pip install -r requirements.txt`) ou redémarrez l'application sur Streamlit Cloud (*Reboot app*).
 - *PDF sans texte* : PDF scanné. L'OCR n'est pas géré ; utilisez un PDF texte.
